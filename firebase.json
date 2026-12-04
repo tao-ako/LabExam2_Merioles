@@ -1,0 +1,26 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "merioleslab2",
+          "appId": "1:586505544322:android:82dfd68b9b2dfa2fe48a9b",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "merioleslab2",
+          "configurations": {
+            "android": "1:586505544322:android:82dfd68b9b2dfa2fe48a9b",
+            "ios": "1:586505544322:ios:e4d157338a1d6c55e48a9b",
+            "web": "1:586505544322:web:90c28835cb9416f0e48a9b"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}
